@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReturnFlow</string>
+    <string name="offline_title">Hors ligne</string>
+    <string name="offline_message">Pas de connexion internet.\nVérifiez votre réseau et réessayez.</string>
+    <string name="retry_button">Réessayer</string>
+    <string name="camera_permission_title">Permission caméra requise</string>
+    <string name="camera_permission_message">ReturnFlow utilise la caméra pour scanner les codes-barres des colis.</string>
+</resources>
